@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Resultados de Encuestas - Diagnóstico Energético Rural</title>
+    <!-- Incluimos Tailwind CSS para que la página se vea bien en cualquier dispositivo. -->
+    <script src="https://cdn.tailwindcss.com"></script>
+    <style>
+        /* Definimos la fuente para toda la página. */
+        body {
+            font-family: 'Inter', sans-serif;
+        }
+        /* Estilos generales para la tabla de resultados. */
+        .table-auto {
+            width: 100%; 
+            border-collapse: collapse; 
+        }
+        .table-auto th, .table-auto td {
+            padding: 0.75rem; 
+            text-align: left; 
+            border-bottom: 1px solid #e5e7eb; 
+        }
+        .table-auto th {
+            background-color: #f3f4f6; /* Fondo gris claro para los encabezados de la tabla. */
+            font-weight: 600; 
+            color: #374151; 
+            text-transform: uppercase; 
+            font-size: 0.875rem; 
+        }
+        .table-auto tbody tr:hover {
+            background-color: #f9fafb; 
+        }
+        /* Estilo para el mensaje cuando no hay resultados. */
+        .no-results {
+            padding: 1.5rem; 
+            text-align: center; 
+            color: #6b7280;
+            font-style: italic; 
+        }
+    </style>
+</head>
+<body class="bg-gray-50 text-gray-800 flex flex-col min-h-screen">
+
+    <!-- Sección de encabezado de la página. -->
+    <header class="bg-white shadow-sm py-8 md:py-12">
+        <div class="container mx-auto px-4 text-center">
+            <h1 class="text-4xl md:text-5xl font-bold text-indigo-700 leading-tight tracking-tight">Resultados de Encuestas Realizadas</h1>
+            <p class="mt-4 text-lg md:text-xl text-gray-600 max-w-3xl mx-auto">
+                Aquí podrás visualizar los datos y análisis de las encuestas sobre acceso a energía en comunidades rurales.
+            </p>
+        </div>
+    </header>
+
+    <!-- Sección principal de contenido. -->
+    <main class="flex-grow container mx-auto px-4 mt-8 md:mt-12">
+        <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg mb-8">
+            <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">Encuestas Enviadas</h2>
+            
+            <!-- Este div es donde nuestro JavaScript va a insertar la tabla de resultados. -->
+            <div id="survey-results-container" class="overflow-x-auto">
+                <!-- Si no hay encuestas, se mostrará este mensaje. -->
+                <p class="no-results" id="no-results-message">No hay encuestas enviadas aún.</p>
+            </div>
+
+    </main>
+
+    <!-- Botón para volver a la página principal. -->
+            <div class="text-center mt-8">
+                <a href="02_pagina_inicio.html" class="inline-block py-3 px-8 bg-indigo-600 text-white font-bold rounded-full shadow-lg hover:bg-indigo-700 transition-colors duration-200">
+                    Volver a la página principal
+                </a>
+            </div>
+        </div>
+    
+
+    <!-- Botón para borrar los datos de las encuestas -->
+    <div class="mt-8 text-center">
+    <button id="clear-results-btn" class="p-3 bg-red-500 text-white rounded-lg hover:bg-red-600 transition-colors duration-200 flex items-center justify-center mx-auto">
+        <svg class="w-6 h-6" fill="none" stroke="currentColor" viewBox="0 0 24 24" xmlns="http://www.w3.org/2000/svg">
+            <path stroke-linecap="round" stroke-linejoin="round" stroke-width="2" d="M19 7l-.867 12.142A2 2 0 0116.138 21H7.862a2 2 0 01-1.995-1.858L5 7m5 4v6m4-6v6m1-10V4a1 1 0 00-1-1h-4a1 1 0 00-1 1v3M4 7h16"></path>
+        </svg>
+        <span class="ml-2">BORRAR DATOS</span>
+    </button>
+    </div>
+
+    <!-- Pie de página con información de derechos de autor. -->
+    <footer class="bg-white shadow-inner mt-12 py-6">
+        <div class="container mx-auto px-4 text-center text-gray-500">
+            <p>&copy; 2024 Diagnóstico Energético Rural. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <!-- Incluimos el archivo JavaScript al final del cuerpo para que la página cargue primero. -->
+    <script src="script.js"></script>
+    <script src="https://cdn.jsdelivr.net/npm/chart.js"></script>
+
+    <!-- Gráfico de pastel -->
+    <div class="bg-white p-6 md:p-8 rounded-xl shadow-lg">
+    <h2 class="text-2xl md:text-3xl font-bold text-gray-800 mb-4">Análisis Visual de los Datos</h2>
+    <div class="grid grid-cols-1 md:grid-cols-2 gap-8">
+        <div class="chart-container bg-gray-50 p-4 rounded-lg shadow-inner">
+            <canvas id="barChart"></canvas>
+        </div>
+        <div class="chart-container bg-gray-50 p-4 rounded-lg shadow-inner">
+            <canvas id="pieChart"></canvas>
+        </div>
+    </div>
+</div>
+
+
+    <!-- Para tabla de promedio-->
+<section id="analisis-python" class="bg-white shadow-xl rounded-lg p-6 mt-8">
+    <h2 class="text-2xl font-bold mb-4 text-indigo-700">Análisis Estadístico con Python (Simulado)</h2>
+    <div id="estadisticas-container">
+        </div>
+</section>
+</body>
+</html>
+</body>
+</html>

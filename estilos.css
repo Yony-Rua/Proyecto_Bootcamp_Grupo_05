@@ -1,0 +1,164 @@
+/* Estilos para la página de inicio , seccion de encuesta y botones*/
+body {
+    background-color: #f0f4f7;
+    font-family: "Segoe UI", sans-serif;
+    color: #333;
+    margin: 0;
+    padding: 0;
+}
+.top-section {
+    background-color: #ffffff;
+    padding: 50px 0;
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #dee2e6;
+}
+.placeholder-content {
+    padding: 15px;
+    border: 1px dashed #ccc;
+    margin: 10px auto;
+    background-color: #f8f9fa;
+    font-weight: bold;
+    text-align: center;
+}
+.survey-box {
+    background-color: #ffffff;
+    border: 1px solid #ced4da;
+    padding: 30px;
+    text-align: center;
+    margin-bottom: 20px;
+    border-radius: 8px;
+    box-shadow: 0 2px 5px rgba(0, 0, 0, 0.08);
+     min-height: 250px;
+}
+.arrow-indicator {
+    position: absolute;
+    font-weight: bold;
+    color: #343a40;
+    white-space: nowrap;
+}
+.arrow-left {
+    left: -120px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.arrow-right {
+    right: -120px;
+    top: 50%;
+    transform: translateY(-50%);
+}
+.arrow-left::after {
+    content: ' →';
+}
+.arrow-right::before {
+    content: '← ';
+}
+.accion-central {
+    margin-top: 30px;
+    text-align: center;
+    background-color: #ffffff;
+    color: #333;
+    padding: 15px 30px;
+    border-radius: 10px;
+    font-weight: 500;
+    font-size: 1.1rem;
+    box-shadow: 0 2px 6px rgba(0,0,0,0.1);
+    border: 1px solid #dee2e6;
+    max-width: 700px;
+    margin-left: auto;
+    margin-right: auto;
+}
+
+/*  para el formulario de encuesta */
+.contenedor {
+  max-width: 600px;
+  margin: 40px auto;
+  background-color: #f8f9fc;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+}
+/*  título de la encuesta */
+h1 {
+  text-align: center;
+  color: #006699;
+  margin-bottom: 30px;
+}
+ grupos de formulario y etiquetas */
+.form-group {
+  margin-bottom: 20px;
+}
+label {
+  display: block;
+  font-weight: 600;
+  margin-bottom: 5px;
+}
+/* los campos de entrada, selectores y áreas de texto */
+input, select, textarea {
+  width: 100%;
+  padding: 10px;
+  font-size: 16px;
+  border: 1px solid #ccc;
+  border-radius: 6px;
+  box-sizing: border-box;
+}
+textarea {
+  resize: vertical;
+}
+/*  botones de envío y reinicio */
+.botones {
+  display: flex;
+  justify-content: space-between;
+  margin-top: 30px;
+}
+button {
+  background-color: #007bff;
+  color: white;
+  padding: 10px 20px;
+  font-size: 16px;
+  border: none;
+  border-radius: 6px;
+  cursor: pointer;
+  transition: background-color 0.3s ease;
+}
+button:hover {
+  background-color: #0056b3;
+}
+/* Estilo general */
+.contenedor {
+  background-color: #f8f9fa;
+  padding: 30px;
+  border-radius: 10px;
+  box-shadow: 0 0 10px rgba(0,0,0,0.1);
+  max-width: 700px;
+}
+/* Estilos de botones de opciones  */
+.option-btn {
+  display: block;
+  width: 100%;
+  max-width: 500px;
+  margin: 10px auto;
+  padding: 12px 20px;
+  border: 1px solid #ced4da;
+  border-radius: 8px;
+  background-color: #ffffff;
+  color: #212529;
+  font-size: 16px;
+  text-align: left;
+  cursor: pointer;
+  transition: background-color 0.3s, color 0.3s;
+}
+.option-btn:hover {
+  background-color: #e9ecef;
+  color: #000;
+}
+.option-btn.selected {
+  background-color: #cce5ff;
+  border-color: #66b0ff;
+  font-weight: bold;
+}
+input[type="number"]::-webkit-outer-spin-button,
+input[type="number"]::-webkit-inner-spin-button {
+    -webkit-appearance: none;
+    margin: 0;
+}
